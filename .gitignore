@@ -46,3 +46,4 @@ Thumbs.db
 # Các file khác có thể bỏ
 *.tmp
 *.temp
+dataset/
