@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# Môi trường ảo của bạn
+venv/
+
+# Output (ảnh, CSV, log)
+outputs/
+*.png
+*.jpg
+*.jpeg
+*.csv
+*.log
+*.out
+
+# Dữ liệu lớn
+dataset/
+*.pkl
+*.h5
+*.pt
+*.ckpt
+*.pb
+*.bin
+*.npy
+*.npz
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Hệ thống
+.DS_Store
+Thumbs.db
+
+# Các file khác có thể bỏ
+*.tmp
+*.temp
