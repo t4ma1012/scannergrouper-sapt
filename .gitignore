@@ -54,3 +54,4 @@ dataset/
 **/result_by_service/
 scannergrouper/scannergrouper-f/dataset/
 scannergrouper/scannergrouper-i/dataset/
+**/*.npy
