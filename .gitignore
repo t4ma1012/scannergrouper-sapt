@@ -47,3 +47,10 @@ Thumbs.db
 *.tmp
 *.temp
 dataset/
+**/dataset/
+**/*.npy
+**/*.pcap
+**/*.csv
+**/result_by_service/
+scannergrouper/scannergrouper-f/dataset/
+scannergrouper/scannergrouper-i/dataset/
